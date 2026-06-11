@@ -1,0 +1,13 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.padre{
+    display: grid;
+    grid-template-columns: repeat(10fr);
+    grid-template-rows: repeat(10fr);
+}
+.c1{
+    grid-column: 1/11;
+    grid-row: 1/2;
+}
